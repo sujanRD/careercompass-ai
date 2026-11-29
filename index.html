@@ -8,11 +8,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
- <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <div class="app-shell">
-    <!-- Sidebar Navigation -->
     <aside class="sidebar" id="sidebar">
       <div class="brand">
         <div class="brand-logo">CC</div>
@@ -39,7 +38,6 @@
       </div>
     </aside>
 
-    <!-- Main Content Shell -->
     <div class="main-area">
       <header class="topbar">
         <div class="topbar-left">
@@ -60,16 +58,12 @@
         </div>
       </header>
 
-      <main class="content" id="appContent">
-        <!-- Views rendered dynamically by js/app.js -->
-      </main>
+      <main class="content" id="appContent"></main>
     </div>
   </div>
 
-  <!-- Floating AI Mentor Button -->
   <button class="fab-mentor" id="fabMentorBtn">✨ AI Career Mentor</button>
 
-  <!-- AI Mentor Slide-Over Drawer -->
   <div class="drawer-backdrop" id="mentorDrawerBackdrop">
     <div class="mentor-drawer" role="dialog" aria-label="AI Career Mentor">
       <div class="card-header" style="margin-bottom:8px; border-bottom:1px solid var(--border-subtle); padding-bottom:10px;">
@@ -95,16 +89,15 @@
     </div>
   </div>
 
-  <!-- Generic Modal (AI Settings / Project README Preview) -->
   <div class="modal-backdrop" id="appModalBackdrop">
     <div class="modal-card" id="appModalCard" role="dialog" aria-modal="true"></div>
   </div>
 
   <div class="toast" id="appToast"></div>
 
- <script defer src="data.js"></script>
-<script defer src="aiEngine.js"></script>
-<script defer src="charts.js"></script>
-<script defer src="app.js"></script>
+  <script defer src="data.js"></script>
+  <script defer src="aiEngine.js"></script>
+  <script defer src="charts.js"></script>
+  <script defer src="app.js"></script>
 </body>
 </html>
