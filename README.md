@@ -4,8 +4,8 @@
 
 ## 🎥 Live Working Demonstration Video (Mandatory)
 
-- **Google Drive Demo Video Link:** `[PASTE YOUR GOOGLE DRIVE VIDEO LINK HERE]` *(Set link sharing to "Anyone with the link can view" before submitting on Unstop)*
-- **Live Deployed URL (Optional):** `[PASTE YOUR VERCEL OR GITHUB PAGES URL HERE]`
+- **Google Drive Demo Video Link:** `https://drive.google.com/file/d/13u-jPubePyv19r_UhMq03tt1OFfyacO0/view?usp=sharing` *(Set link sharing to "Anyone with the link can view" before submitting on Unstop)*
+- **Live Deployed URL (Optional):** `https://sujanrd.github.io/careercompass-ai/`
 
 ---
 
