@@ -1,0 +1,27 @@
+Created At: 2026-11-29T12:19:04+05:30
+Completed At: 2026-11-29T12:19:11+05:30
+Command exited with code 0.
+
+Command output:
+
+FullName                                                                      Length
+--------                                                                      ------
+C:\Users\SUJAN RD\.gemini\antigravity\scratch\careercompass-ai\api                  
+C:\Users\SUJAN RD\.gemini\antigravity\scratch\careercompass-ai\css                  
+C:\Users\SUJAN RD\.gemini\antigravity\scratch\careercompass-ai\js                   
+C:\Users\SUJAN RD\.gemini\antigravity\scratch\careercompass-ai\.env.example   346   
+C:\Users\SUJAN RD\.gemini\antigravity\scratch\careercompass-ai\.gitignore     169   
+C:\Users\SUJAN RD\.gemini\antigravity\scratch\careercompass-ai\index.html     5208  
+C:\Users\SUJAN RD\.gemini\antigravity\scratch\careercompass-ai\package.json   420   
+C:\Users\SUJAN RD\.gemini\antigravity\scratch\careercompass-ai\README.md      6340  
+C:\Users\SUJAN RD\.gemini\antigravity\scratch\careercompass-ai\vercel.json    238   
+C:\Users\SUJAN RD\.gemini\antigravity\scratch\careercompass-ai\api\ai.js      3940  
+C:\Users\SUJAN RD\.gemini\antigravity\scratch\careercompass-ai\css\styles.css 13408 
+C:\Users\SUJAN RD\.gemini\antigravity\scratch\careercompass-ai\js\aiEngine.js 26927 
+C:\Users\SUJAN RD\.gemini\antigravity\scratch\careercompass-ai\js\app.js      63273 
+C:\Users\SUJAN RD\.gemini\antigravity\scratch\careercompass-ai\js\charts.js   4589  
+C:\Users\SUJAN RD\.gemini\antigravity\scratch\careercompass-ai\js\data.js     49194 
+True
+True
+
+

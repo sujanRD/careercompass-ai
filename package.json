@@ -1,0 +1,19 @@
+{
+  "name": "careercompass-ai",
+  "version": "1.0.0",
+  "description": "AI-Powered Career Development Platform built for the UnsaidTalks Hackathon 2026",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve . -l 3000",
+    "start": "npx serve . -l 3000"
+  },
+  "keywords": [
+    "ai",
+    "career-development",
+    "skill-gap-analysis",
+    "learning-roadmap",
+    "hackathon",
+    "edtech"
+  ],
+  "license": "MIT"
+}

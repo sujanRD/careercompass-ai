@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CareerCompass AI — Intelligent Career Development Platform</title>
+  <meta name="description" content="AI-powered career discovery, skill assessment, gap analysis, personalized learning roadmaps, portfolio projects, and interview preparation for tech students." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-logo">CC</div>
+        <div>
+          <h1>CareerCompass AI</h1>
+          <span>Student Career Companion</span>
+        </div>
+      </div>
+
+      <nav class="nav-list" aria-label="Primary Navigation">
+        <button class="nav-item active" data-tab="dashboard">📊 Overview Dashboard</button>
+        <button class="nav-item" data-tab="onboarding">🧭 Student Profile</button>
+        <button class="nav-item" data-tab="careers">🚀 Career Discovery</button>
+        <button class="nav-item" data-tab="assessment">🧪 Skill Assessment</button>
+        <button class="nav-item" data-tab="gap">🎯 Skill Gap Analysis</button>
+        <button class="nav-item" data-tab="roadmap">🗺️ Learning Roadmap</button>
+        <button class="nav-item" data-tab="projects">🛠️ Portfolio Projects</button>
+        <button class="nav-item" data-tab="interview">🎤 Interview &amp; Resume</button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button class="btn btn-secondary btn-sm" id="openMentorFromNav" style="width:100%;">✨ Ask AI Mentor</button>
+        <button class="btn btn-ghost btn-sm" id="toggleThemeBtn" style="width:100%; color:#cbd5e1;">🌗 Toggle Dark Mode</button>
+      </div>
+    </aside>
+
+    <!-- Main Content Shell -->
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">☰</button>
+          <div>
+            <strong id="pageTitle" style="font-size:15.5px;">Overview Dashboard</strong>
+            <div id="topbarSubtitle" style="font-size:12px; color:var(--text-muted);">Loading profile...</div>
+          </div>
+        </div>
+
+        <div class="topbar-actions">
+          <button class="status-pill hybrid" id="aiStatusBtn" title="Configure AI Engine / API Key">
+            <span class="pulse"></span>
+            <span id="aiStatusLabel">Smart Career Engine</span>
+          </button>
+          <button class="btn btn-secondary btn-sm" id="logHoursBtn">+ Log 1h Study</button>
+          <button class="btn btn-primary btn-sm" id="runFullAiRefreshBtn">✨ AI Refresh</button>
+        </div>
+      </header>
+
+      <main class="content" id="appContent">
+        <!-- Views rendered dynamically by js/app.js -->
+      </main>
+    </div>
+  </div>
+
+  <!-- Floating AI Mentor Button -->
+  <button class="fab-mentor" id="fabMentorBtn">✨ AI Career Mentor</button>
+
+  <!-- AI Mentor Slide-Over Drawer -->
+  <div class="drawer-backdrop" id="mentorDrawerBackdrop">
+    <div class="mentor-drawer" role="dialog" aria-label="AI Career Mentor">
+      <div class="card-header" style="margin-bottom:8px; border-bottom:1px solid var(--border-subtle); padding-bottom:10px;">
+        <div>
+          <h3 class="card-title">✨ AI Career Mentor</h3>
+          <p class="card-subtitle">Context-aware guidance using your skills, gaps &amp; roadmap</p>
+        </div>
+        <button class="btn btn-ghost btn-sm" id="closeMentorBtn">✕</button>
+      </div>
+
+      <div class="chip-pool" style="margin-bottom:8px;">
+        <button class="chip mentor-quick" data-q="What should I focus on this week?">What to focus on this week?</button>
+        <button class="chip mentor-quick" data-q="How can I make my resume stronger for this role?">Improve my resume</button>
+        <button class="chip mentor-quick" data-q="How should I prepare for technical interviews?">Interview prep tips</button>
+      </div>
+
+      <div class="chat-messages" id="mentorMessages"></div>
+
+      <form id="mentorForm" style="display:flex; gap:8px; padding-top:10px; border-top:1px solid var(--border-subtle);">
+        <input class="input" id="mentorInput" type="text" placeholder="Ask about skills, projects, interviews..." required />
+        <button class="btn btn-primary" type="submit">Send</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Generic Modal (AI Settings / Project README Preview) -->
+  <div class="modal-backdrop" id="appModalBackdrop">
+    <div class="modal-card" id="appModalCard" role="dialog" aria-modal="true"></div>
+  </div>
+
+  <div class="toast" id="appToast"></div>
+
+  <script defer src="js/data.js"></script>
+  <script defer src="js/aiEngine.js"></script>
+  <script defer src="js/charts.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>
